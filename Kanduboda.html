@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Alsisila Eco Lounge</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI', sans-serif;
+}
+
+body{
+background:#f5f5f0;
+color:#333;
+}
+
+/* Header */
+
+header{
+background:#2f4f2f;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav{
+display:flex;
+justify-content:center;
+background:#3f6b3f;
+flex-wrap:wrap;
+}
+
+nav a{
+color:white;
+padding:15px 25px;
+text-decoration:none;
+transition:0.3s;
+}
+
+nav a:hover{
+background:#6aa56a;
+}
+
+/* Hero */
+
+.hero{
+height:600px;
+background:url("kanduboda.jpg") center/cover no-repeat;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+}
+
+.hero h1{
+font-size:50px;
+background:rgba(0,0,0,0.4);
+padding:20px 40px;
+border-radius:10px;
+}
+
+/* Sections */
+
+section{
+padding:70px 10%;
+}
+
+h2{
+color:#2f4f2f;
+margin-bottom:20px;
+}
+
+/* Services */
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.service{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 5px 20px rgba(0,0,0,0.1);
+transition:0.4s;
+}
+
+.service:hover{
+transform:translateY(-8px);
+}
+
+/* Booking */
+
+.booking{
+background:#e8f1e8;
+padding:40px;
+border-radius:10px;
+max-width:600px;
+}
+
+form{
+display:grid;
+gap:15px;
+}
+
+input, textarea{
+padding:12px;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+button{
+padding:12px;
+border:none;
+background:#2f4f2f;
+color:white;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#1f351f;
+}
+
+/* Reviews */
+
+.reviews{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.review{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* WhatsApp Button */
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 20px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* Footer */
+
+footer{
+background:#2f4f2f;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Alsisila Eco Lounge</h1>
+<p>Relax   Refresh   Reconnect with Nature</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Services</a>
+<a href="#">Booking</a>
+<a href="#">Reviews</a>
+</nav>
+
+<div class="hero">
+<h1>Welcome to Alsisila Eco Lounge</h1>
+</div>
+
+<section>
+<h2>Our Services</h2>
+<div class="services">
+
+<div class="service">
+<h3>Eco Stay</h3>
+<p>Comfortable nature-friendly accommodation.</p>
+</div>
+
+<div class="service">
+<h3>Nature Experience</h3>
+<p>Enjoy peaceful surroundings and greenery.</p>
+</div>
+
+<div class="service">
+<h3>Relaxation</h3>
+<p>A perfect place to unwind away from the city.</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2>Book Your Stay</h2>
+<div class="booking">
+
+<form>
+<input type="text" placeholder="Your Name">
+<input type="email" placeholder="Email">
+<textarea placeholder="Message"></textarea>
+<button type="submit">Send Booking Request</button>
+</form>
+
+</div>
+</section>
+
+<section>
+<h2>Guest Reviews</h2>
+<div class="reviews">
+
+<div class="review">
+<p>"Beautiful and peaceful place!"</p>
+</div>
+
+<div class="review">
+<p>"Perfect eco getaway."</p>
+</div>
+
+</div>
+</section>
+
+<a class="whatsapp" href="#">WhatsApp</a>
+
+<footer>
+<p>  2026 Alsisila Eco Lounge</p>
+</footer>
+
+</body>
+</html>
